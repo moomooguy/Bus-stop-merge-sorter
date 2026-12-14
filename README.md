@@ -24,6 +24,7 @@
 -clear unwanted stops
 -input bus stop names with their crowd counts
 -press 'rank stops' to see ranked list of the stops
-render link: 
+render link: https://bus-stop-merge-sorter.onrender.com
+github link: https://github.com/moomooguy/Bus-stop-merge-sorter
 ## Author & AI Acknowledgment
 I used ai to correct my code, as well as to remind me of any niche details that might be missed
